@@ -1,4 +1,3 @@
-# 👨‍💻 About Me:
 # 👋 Olá! Eu sou o Williams!  
 
 Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** 🎓, com foco em **análise de dados** e automação de processos.  
