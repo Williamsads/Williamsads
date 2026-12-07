@@ -1,35 +1,81 @@
-# 👋 Olá! Eu sou o Williams!
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f766e,100:2563eb&height=190&section=header&text=Williams%20Am%C3%A9rico&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack%20%E2%80%A2%20Sa%C3%BAde%20P%C3%BAblica&descAlignY=58&descSize=18" alt="Williams Américo"/>
+</p>
 
-Desenvolvedor **full stack** e estudante de **Análise e Desenvolvimento de Sistemas (ADS)** 🎓, em Recife.
-Construo sistemas web para a área da **saúde pública**, do banco de dados à tela, com foco em automação de processos e dados.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=14B8A6&center=true&vCenter=true&width=600&lines=Python+%2B+Flask+%2B+PostgreSQL;Do+banco+de+dados+%C3%A0+tela;Automa%C3%A7%C3%A3o+com+WhatsApp;Tecnologia+a+servi%C3%A7o+do+SUS+%F0%9F%92%99" alt="Typing SVG"/>
+</p>
 
-## 🏥 **No que estou trabalhando**
-- **QualiSUS** — sistema de gestão de saúde do trabalhador (repositório privado):
-  agendamento online, recepção, prontuário eletrônico, fila de espera, indicadores e
-  avisos automáticos por **WhatsApp** para os pacientes.
-- Mais de **650 commits em 2026** 🚀
-
-## 💻 **Habilidades**
-- **Python** 🐍 – Flask, APIs, automação e análise de dados
-- **SQL** 💾 – PostgreSQL e MySQL (modelagem, migrations, consultas)
-- **JavaScript** ⚡ – interfaces dinâmicas, Tailwind CSS
-- **Integrações** 🔗 – API do WhatsApp (Evolution), jobs agendados
-- **Git** 🌱 – versionamento e deploy
-- **Excel e Power BI** 📊 – dashboards e visualizações
-- **NoSQL** 🗄️ – MongoDB
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/williams-américo)
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![SQL](https://img.shields.io/badge/sql-%23CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![NoSQL](https://img.shields.io/badge/nosql-%2307405e.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Excel](https://img.shields.io/badge/excel-%2317A800.svg?style=for-the-badge&logo=microsoft-excel&logoColor=white) ![Power BI](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Williamsads&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Williamsads&theme=github-dark-blue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Williamsads&theme=github_dark&hide_border=false&layout=compact)
+<p align="center">
+  <a href="https://www.linkedin.com/in/williams-américo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Recife%20%E2%80%A2%20PE-0f766e?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Recife"/>
+  <img src="https://komarev.com/ghpvc/?username=Williamsads&color=0f766e&style=for-the-badge&label=VISITAS" alt="Visitas"/>
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Williamsads&icon=1&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table>
+<tr>
+<td width="55%" valign="top">
+
+### 🙋‍♂️ Sobre mim
+
+Desenvolvedor **full stack** e estudante de **Análise e Desenvolvimento de Sistemas** 🎓.
+Construo sistemas web para a **saúde pública**, cuidando de tudo: modelagem do banco,
+regras de negócio, telas e automações.
+
+- 🔭 Trabalhando no **QualiSUS**
+- 🌱 Aprendendo mais sobre dados, segurança e boas práticas
+- ⚡ Gosto de transformar processo manual em sistema
+
+</td>
+<td width="45%" valign="top">
+
+### 🏥 QualiSUS <sub>(privado)</sub>
+
+Sistema de gestão de **saúde do trabalhador**:
+
+| | |
+|---|---|
+| 📅 | Agendamento online |
+| 🛎️ | Recepção e fila |
+| 🩺 | Prontuário eletrônico |
+| 📊 | Indicadores |
+| 💬 | Avisos por WhatsApp |
+
+**+650 commits em 2026** 🚀
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🛠️ Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask,postgres,mysql,mongodb,js,html,css,tailwind,git,github,linux,vscode&perline=13" alt="Tecnologias"/>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+  <img src="https://img.shields.io/badge/WhatsApp%20API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp API"/>
+</p>
+
+---
+
+### 📊 Estatísticas
+
+<p align="center">
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Williamsads&theme=tokyonight" alt="Estatísticas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Williamsads&theme=tokyonight" alt="Linguagens"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Williamsads&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência"/>
+</p>
+
+<!-- Rodapé -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,100:0f766e&height=110&section=footer" alt=""/>
+</p>
